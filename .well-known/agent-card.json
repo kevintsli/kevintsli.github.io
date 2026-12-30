@@ -1,0 +1,75 @@
+{
+  "name": "Kevin Tsung-Ju Li profile agent",
+  "description": "Answers questions about Kevin Tsung-Ju Li, Ph.D., from the public profile page, and tells how to contact him. It does not act or agree to anything for him.",
+  "supportedInterfaces": [
+    {
+      "url": "https://agent.agent-ome.com/",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "provider": {
+    "organization": "Kevin Tsung-Ju Li",
+    "url": "https://www.agent-ome.com/"
+  },
+  "version": "2026-12-30T12:00:00+08:00",
+  "documentationUrl": "https://www.agent-ome.com/llms.txt",
+  "iconUrl": "https://www.agent-ome.com/favicon.ico",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "extendedAgentCard": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain",
+    "application/ld+json"
+  ],
+  "skills": [
+    {
+      "id": "profile",
+      "name": "Profile and expertise",
+      "description": "Who he is, his fields, papers, patents and FDA milestones.",
+      "tags": [
+        "biotech",
+        "fermentation",
+        "medicinal fungi",
+        "regulatory science",
+        "applied AI"
+      ],
+      "examples": [
+        "Who is Kevin Tsung-Ju Li?",
+        "What does Kevin Tsung-Ju Li specialize in?"
+      ]
+    },
+    {
+      "id": "work-with",
+      "name": "Ways to work together",
+      "description": "Collaboration, advisory and speaking, and the contact link.",
+      "tags": [
+        "collaboration",
+        "advisory",
+        "speaking",
+        "contact"
+      ],
+      "examples": [
+        "How can I work with Kevin Tsung-Ju Li?"
+      ]
+    },
+    {
+      "id": "agentome5",
+      "name": "Agentome5",
+      "description": "What his agentic system for metabolite tracing does.",
+      "tags": [
+        "agentic AI",
+        "metabolomics",
+        "probiotics"
+      ],
+      "examples": [
+        "What is Agentome5?"
+      ]
+    }
+  ]
+}
