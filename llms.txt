@@ -18,6 +18,10 @@ He is open to three kinds of work: collaboration on fermentation and medicinal f
 
 Agentome5 is an agentic AI system created by Kevin Tsung-Ju Li that takes a probiotic strain's fermentation metabolite profile and traces each detected compound through five layers of biology: secretome, receptor binding, pathway activation, physiological response, and clinical outcome. Work that previously took 3 to 12 months of QTOF-MS annotation, literature mining, and pathway mapping now runs in minutes.
 
+## What is Agent-ome?
+
+Agent-ome is the personal website of Kevin Tsung-Ju Li, Ph.D., a biotech scientist who builds AI agents for the lab.
+
 ## Awards
 
 - Innovation of the Year, BioAsia-Taiwan (2026)
